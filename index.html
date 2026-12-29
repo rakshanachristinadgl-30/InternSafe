@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InternSafe – Fake Internship and Scam Checker</title>
+  <meta
+    name="description"
+    content="InternSafe helps students inspect internship messages for common scam indicators using transparent, browser-based rules."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#checker" class="brand" aria-label="InternSafe Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg
+            viewBox="0 0 48 48"
+            width="40"
+            height="40"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <defs>
+              <linearGradient id="shieldGrad" x1="8" y1="4" x2="40" y2="44" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1a4780" />
+                <stop offset="100%" stop-color="#0b2240" />
+              </linearGradient>
+              <linearGradient id="accentGrad" x1="16" y1="16" x2="34" y2="33" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#34d399" />
+                <stop offset="100%" stop-color="#0f8f66" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M24 3.5L7.5 10.2V22.4C7.5 33.1 14.5 41.9 24 44.8C33.5 41.9 40.5 33.1 40.5 22.4V10.2L24 3.5Z"
+              fill="url(#shieldGrad)"
+              stroke="#14a979"
+              stroke-width="2"
+            />
+            <path
+              d="M16.5 24.2L21.5 29.2L32 18.7"
+              stroke="url(#accentGrad)"
+              stroke-width="4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title-row">
+            <span class="brand-name">InternSafe</span>
+            <span class="badge-prototype">Prototype</span>
+          </span>
+          <span class="subtitle">Student Safety Checker</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-links" id="navMenu">
+          <li><a href="#checker" class="nav-link active">Message Checker</a></li>
+          <li><a href="#red-flags" class="nav-link">What We Check</a></li>
+          <li><a href="#safety-guide" class="nav-link">Safety Guide</a></li>
+          <li><a href="#disclaimer" class="nav-link">Disclaimer</a></li>
+        </ul>
+
+        <div class="privacy-pill" title="Messages are analyzed locally in your browser">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Local &amp; Private</span>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <svg class="icon-open" viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- Hero & Checker Section -->
+    <section class="hero-band" id="checker">
+      <div class="container">
+        <div class="intro-section">
+          <span class="eyebrow-pill">
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+              <path
+                d="M10 2L3.5 4.7V9.7C3.5 13.8 6.2 17 10 18C13.8 17 16.5 13.8 16.5 9.7V4.7L10 2Z"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M7.3 10.1L9.2 12L13 8.1"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            Fake Internship and Scam Checker
+          </span>
+          <h1>Check an internship message before you respond or pay</h1>
+          <p class="hero-desc">
+            InternSafe helps students identify suspicious internship offers in emails, WhatsApp texts,
+            and direct messages—highlighting common warning signs with clear, rule-based explanations.
+          </p>
+
+          <div class="trust-strip" aria-label="Application highlights">
+            <div class="trust-item">
+              <span class="trust-icon trust-icon-navy" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none">
+                  <path d="M4 5H16M4 10H12M4 15H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <circle cx="15.5" cy="10" r="2" stroke="currentColor" stroke-width="1.6" />
+                </svg>
+              </span>
+              <div>
+                <strong>11 Weighted Rules</strong>
+                <span>Severity-adjusted scam checks</span>
+              </div>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon trust-icon-green" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none">
+                  <rect x="4" y="9" width="12" height="8" rx="2" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M7 9V6.5C7 4.84 8.34 3.5 10 3.5C11.66 3.5 13 4.84 13 6.5V9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                </svg>
+              </span>
+              <div>
+                <strong>100% Client-Side</strong>
+                <span>Messages never leave your device</span>
+              </div>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon trust-icon-navy" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none">
+                  <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M10 6.8V10.2M10 13.1H10.01" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+                </svg>
+              </span>
+              <div>
+                <strong>Transparent Prototype</strong>
+                <span>Educational guidance, not legal proof</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Analyzer Card -->
+        <section class="card checker-card" aria-labelledby="checker-heading">
+          <div class="card-header-row">
+            <div class="card-title-with-icon">
+              <span class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                  <path
+                    d="M7 3.5H14L18.5 8V19.5C18.5 20.05 18.05 20.5 17.5 20.5H7C6.45 20.5 6 20.05 6 19.5V4.5C6 3.95 6.45 3.5 7 3.5Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M13.5 3.5V8.5H18.5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  <path d="M9 12.5H15.5M9 16H13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <div>
+                <h2 id="checker-heading">Paste Internship Message</h2>
+                <p class="card-subtext">Include the full email, DM, stipend, and contact details for a better check.</p>
+              </div>
+            </div>
+
+            <div class="sample-bar" aria-label="Load sample messages for testing">
+              <span class="sample-label">Try example:</span>
+              <button type="button" class="sample-btn sample-high" data-sample="high">
+                <span class="sample-dot" aria-hidden="true"></span>High-Risk
+              </button>
+              <button type="button" class="sample-btn sample-medium" data-sample="medium">
+                <span class="sample-dot" aria-hidden="true"></span>Medium-Risk
+              </button>
+              <button type="button" class="sample-btn sample-neutral" data-sample="neutral">
+                <span class="sample-dot" aria-hidden="true"></span>Standard Invite
+              </button>
+            </div>
+          </div>
+
+          <form id="analyzerForm" novalidate>
+            <div class="field-group">
+              <label for="messageInput" class="sr-only">Internship message text</label>
+              <div class="textarea-shell">
+                <textarea
+                  id="messageInput"
+                  name="messageInput"
+                  rows="8"
+                  placeholder="Paste the full internship offer, email, WhatsApp message, or recruiter DM here..."
+                  aria-describedby="inputMeta validationMessage"
+                ></textarea>
+                <div class="input-meta" id="inputMeta">
+                  <span id="charCount">0 characters · 0 words</span>
+                  <span class="shortcut-hint">Tip: Press <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to analyze</span>
+                </div>
+              </div>
+              <div id="validationMessage" class="validation-error" role="alert" hidden></div>
+            </div>
+
+            <div class="button-row">
+              <button type="submit" id="analyzeBtn" class="btn btn-primary">
+                <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                  <path
+                    d="M10 2.5L4 5V9.8C4 13.8 6.5 17 10 18C13.5 17 16 13.8 16 9.8V5L10 2.5Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M7.5 10.2L9.3 12L13 8.2"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Analyze Message
+              </button>
+              <button type="button" id="clearBtn" class="btn btn-secondary">
+                <svg viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true">
+                  <path
+                    d="M4.5 6H15.5M8 6V4.5H12V6M6.5 6L7.1 15.5H12.9L13.5 6"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Clear
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Result Section -->
+        <section
+          id="resultSection"
+          class="card result-card"
+          aria-live="polite"
+          aria-labelledby="resultHeading"
+          hidden
+        >
+          <div class="result-header">
+            <div class="result-title-group">
+              <span class="result-eyebrow">Analysis Result</span>
+              <h2 id="resultHeading">Risk Assessment</h2>
+            </div>
+            <div id="riskBadge" class="risk-badge risk-low">
+              <span id="riskBadgeDot" class="risk-badge-dot" aria-hidden="true"></span>
+              <span id="riskBadgeText">Low Risk</span>
+            </div>
+          </div>
+
+          <div class="score-panel">
+            <div class="score-row">
+              <span class="score-label">Rule-Based Risk Score</span>
+              <span id="scoreValue" class="score-value">0 / 100</span>
+            </div>
+            <div
+              class="meter-track"
+              role="progressbar"
+              id="scoreMeter"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+            >
+              <div id="scoreFill" class="meter-fill"></div>
+            </div>
+            <div class="score-scale" aria-hidden="true">
+              <span>Low Risk (0–19)</span>
+              <span>Medium Risk (20–54)</span>
+              <span>High Risk (55+)</span>
+            </div>
+            <p id="riskSummary" class="risk-summary"></p>
+
+            <div class="metrics-row" aria-label="Analysis metrics">
+              <div class="metric-tile">
+                <span class="metric-label">Indicators Found</span>
+                <strong id="statIndicators" class="metric-value">0</strong>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-label">High-Severity Flags</span>
+                <strong id="statHigh" class="metric-value">0</strong>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-label">Words Analyzed</span>
+                <strong id="statWords" class="metric-value">0</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="distinction-note" role="note">
+            <span class="distinction-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none">
+                <path
+                  d="M10 2.5L3 16.5H17L10 2.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path d="M10 8V11.5M10 14H10.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+            </span>
+            <p>
+              <strong>Risk indicators &ne; confirmed fraud:</strong> This score only reflects automated
+              text patterns found in the message. Flagged phrases are <em>warning signs to investigate</em>,
+              not proof of a scam—and a low score never confirms an offer is legitimate.
+            </p>
+          </div>
+
+          <div id="noIndicatorsBox" class="neutral-notice" hidden>
+            <div class="neutral-notice-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8" />
+                <path d="M12 8V12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                <circle cx="12" cy="16" r="1.2" fill="currentColor" />
+              </svg>
+            </div>
+            <div>
+              <h3>No common scam patterns were detected</h3>
+              <p>
+                This does <strong>not</strong> confirm that the internship is genuine. Sophisticated scams
+                can sound completely professional and pass simple keyword checks. Please verify the company,
+                recruiter identity, and role independently before sharing personal information or accepting an offer.
+              </p>
+            </div>
+          </div>
+
+          <div id="indicatorsContainer" class="result-subsection" hidden>
+            <div class="subsection-heading-row">
+              <h3>Detected Indicators</h3>
+              <span id="indicatorCount" class="count-chip">0 found</span>
+            </div>
+            <ul id="indicatorsList" class="indicators-list"></ul>
+          </div>
+
+          <details id="highlightDetails" class="highlight-details" hidden>
+            <summary>
+              <span class="summary-left">
+                <svg viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true">
+                  <path
+                    d="M2.2 10C3.8 6.5 6.7 4.5 10 4.5C13.3 4.5 16.2 6.5 17.8 10C16.2 13.5 13.3 15.5 10 15.5C6.7 15.5 3.8 13.5 2.2 10Z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="10" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7" />
+                </svg>
+                View message with flagged phrases highlighted
+              </span>
+              <svg class="chevron-icon" viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true">
+                <path d="M5.5 7.75L10 12.25L14.5 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </summary>
+            <div class="highlight-body">
+              <div class="highlight-legend" aria-label="Highlight color key">
+                <span class="legend-item"><span class="legend-swatch swatch-high"></span>High severity</span>
+                <span class="legend-item"><span class="legend-swatch swatch-medium"></span>Medium severity</span>
+                <span class="legend-item"><span class="legend-swatch swatch-low"></span>Low severity</span>
+              </div>
+              <div id="highlightedMessage" class="highlighted-message"></div>
+            </div>
+          </details>
+
+          <div class="result-subsection recommendations-section">
+            <h3>Safety Recommendations for Students</h3>
+            <ul id="recommendationsList" class="recommendations-list"></ul>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- What We Check Section -->
+    <section class="content-section" id="red-flags" aria-labelledby="redFlagsHeading">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow">Detection Rules</span>
+          <h2 id="redFlagsHeading">Common internship scam warning signs we check</h2>
+          <p>InternSafe scans for transparent keyword and pattern clues across six core risk areas.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="info-card">
+            <span class="info-icon icon-red" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                <rect x="3" y="6" width="18" height="12" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.8" />
+                <path d="M6.5 12H6.51M17.5 12H17.51" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </span>
+            <h3>Upfront &amp; Registration Fees</h3>
+            <p>Flags mentions of training, security, enrollment, onboarding, or certificate fees required before starting.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="info-icon icon-red" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                <path d="M4 9L12 4L20 9V11H4V9Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M6.5 11V17M10.2 11V17M13.8 11V17M17.5 11V17M4 19.5H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </span>
+            <h3>Sensitive Personal Details</h3>
+            <p>Alerts on requests for OTPs, passwords, CVV/card numbers, bank account details, Aadhaar, PAN, or SSN.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="info-icon icon-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                <circle cx="12" cy="12.5" r="8" stroke="currentColor" stroke-width="1.8" />
+                <path d="M12 8.2V12.5L15 14.2M9.5 2.5H14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3>Urgent Payment Pressure</h3>
+            <p>Spots artificial countdowns like “pay within 2 hours” or threats that your seat will be cancelled immediately.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="info-icon icon-navy" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                <path d="M12 3L14.6 8.3L20.5 9.1L16.2 13.2L17.2 19L12 16.2L6.8 19L7.8 13.2L3.5 9.1L9.4 8.3L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3>Guaranteed Selection Claims</h3>
+            <p>Identifies offers promising 100% placement, pre-selection, or immediate hiring without any interview.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="info-icon icon-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                <path d="M4 17L9.5 11.5L13 15L20 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M15 7.5H20V12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3>Unrealistic Stipends</h3>
+            <p>Highlights unusually high daily or weekly earnings for minimal effort, data entry, or prepaid task schemes.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="info-icon icon-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                <path d="M4 6.5H20V16.5H12.5L8 20V16.5H4V6.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M8.5 11.5H15.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </span>
+            <h3>Informal Channels &amp; Links</h3>
+            <p>Notes corporate recruiters using personal Gmail/Yahoo accounts, WhatsApp/Telegram, or shortened URLs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Verification Guide Section -->
+    <section class="content-section section-tinted" id="safety-guide" aria-labelledby="guideHeading">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow">Verification Checklist</span>
+          <h2 id="guideHeading">4 steps to independently verify any internship</h2>
+          <p>Always combine automated checks with your own quick research before replying or accepting.</p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number">01</span>
+            <h3>Check the official domain</h3>
+            <p>Search for the company independently and verify that the recruiter’s email matches the official website domain.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">02</span>
+            <h3>Inspect LinkedIn &amp; listings</h3>
+            <p>Look up the recruiter’s profile and confirm the same role appears on the company’s official careers page.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">03</span>
+            <h3>Ask your placement cell</h3>
+            <p>Check with your college career office, faculty advisor, or alumni before signing an offer letter.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">04</span>
+            <h3>Guard money &amp; identity</h3>
+            <p>Pause immediately if asked for upfront payments, UPI transfers, OTPs, or government IDs over chat apps.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Disclaimer Section -->
+    <section class="disclaimer-section" id="disclaimer" aria-labelledby="disclaimer-heading">
+      <div class="container">
+        <div class="disclaimer-card">
+          <div class="disclaimer-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+              <path
+                d="M12 3L21 19H3L12 3Z"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+              <path d="M12 9.5V13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              <circle cx="12" cy="16.5" r="1" fill="currentColor" />
+            </svg>
+          </div>
+          <div>
+            <h2 id="disclaimer-heading">Important Disclaimer</h2>
+            <p>
+              <strong>InternSafe is a basic rule-based prototype</strong> built for educational awareness—it
+              is not a verified, exhaustive, or legally authoritative scam detection system. A low score
+              never guarantees an internship is legitimate, and a flagged message is a warning to inspect
+              closely rather than automatic proof of fraud. Always perform <strong>independent company
+              verification</strong> via official websites, corporate email domains, LinkedIn, and your
+              college placement cell.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo-dot" aria-hidden="true"></span>
+        <span><strong>InternSafe</strong> · Fake Internship and Scam Checker</span>
+      </div>
+      <div class="footer-links">
+        <a href="#checker">Checker</a>
+        <a href="#red-flags">What We Check</a>
+        <a href="#safety-guide">Safety Guide</a>
+        <a href="#disclaimer">Disclaimer</a>
+      </div>
+      <p class="footer-note">Educational Prototype · Built with HTML, CSS &amp; Vanilla JavaScript · No data leaves your device.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
